@@ -40,10 +40,6 @@ The Fifteenth International Conference on Learning Representations (ICLR 2027). 
 <u>Jiahao Zhang</u>, Wenshuo Dong, Jie Li, <u>Wei Tang</u>, <b>Lijie Hu</b>. <br>
 The Fifteenth International Conference on Learning Representations (ICLR 2027). </p>
 
-<li><p><i><b style="color: #C89933">[ICLR]</b> Coarse-to-Fine Neuron-Path Discovery for Interpretable Vision Transformers. [Link] [ArXiv] [code] </i><br>
-<u>Jiahao Zhang</u>, Wenshuo Dong, Jie Li, <u>Wei Tang</u>, <b>Lijie Hu</b>. <br>
-The Fifteenth International Conference on Learning Representations (ICLR 2027). </p>
-
 <li><p><i><b style="color: #C89933">[ICLR]</b> Suppression or Relocation? Safe-Anchored Relocation for LLM Unlearning. [Link] [ArXiv] [code] </i><br>
 <u>Peng Cui</u>, Xiaotian Lin, Hongcheng Gao, <u>Luqing Wang</u>, Yuyu Luo, <b>Lijie Hu</b>. <br>
 The Fifteenth International Conference on Learning Representations (ICLR 2027). </p>
@@ -53,7 +49,7 @@ The Fifteenth International Conference on Learning Representations (ICLR 2027). 
 The Fifteenth International Conference on Learning Representations (ICLR 2027). </p>
 
 <li><p><i><b style="color: #C89933">[ICLR]</b> D-Scope: Decomposing and Steering Diffusion Transformers with Sparse Autoencoders. [Link] [ArXiv] [code] </i><br>
-Xinyue Xu, Jiahao Zhang, <b>Lijie Hu†</b>, Peter Hase, Hao Wang†. <br>
+Xinyue Xu*, <u>Jiahao Zhang*</u>, <b>Lijie Hu†</b>, Peter Hase, Hao Wang†. <br>
 The Fifteenth International Conference on Learning Representations (ICLR 2027). </p>
 
 <h2><b style="color: #C89933">2026</b></h2>
