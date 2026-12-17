@@ -16,6 +16,46 @@ Publications
 
 <ol>
 
+<h2><b style="color: #C89933">2027</b></h2>
+
+<h3>Conference Papers</h3>
+
+<li><p><i><b style="color: #C89933">[ICLR]</b> StructMuon: Compact Core Communication by Reusing Muon History Subspaces. [Link] [ArXiv] [code] </i><br>
+<u>Luqing Wang</u>, Luyao Guo, <b>Lijie Hu</b>. <br>
+The Fifteenth International Conference on Learning Representations (ICLR 2027). </p>
+
+<li><p><i><b style="color: #C89933">[ICLR]</b> Behavioral Requirements for LLM Unlearning: Indistinguishability and Admissibility. [Link] [ArXiv] [code] </i><br>
+<u>Luqing Wang</u>, Luyao Guo, <u>Hongji Li</u>, <b>Lijie Hu</b>. <br>
+The Fifteenth International Conference on Learning Representations (ICLR 2027). </p>
+
+<li><p><i><b style="color: #C89933">[ICLR]</b> In-Context Learning Operates as Concept Subspace Learning. [Link] [ArXiv] [code] </i><br>
+<u>Wei Tang</u>, <u>Xinyan Jiang</u>, Fakhri Karray, <b>Lijie Hu</b>. <br>
+The Fifteenth International Conference on Learning Representations (ICLR 2027). </p>
+
+<li><p><i><b style="color: #C89933">[ICLR]</b> CleanVideo: Adaptive Subspace Intervention for Text-to-Video Concept Erasure. [Link] [ArXiv] [code] </i><br>
+<u>Junchi Liao*</u>, <u>Hongji Li*</u>, Wenrui Zhou, <b>Lijie Hu</b>. <br>
+The Fifteenth International Conference on Learning Representations (ICLR 2027). </p>
+
+<li><p><i><b style="color: #C89933">[ICLR]</b> Coarse-to-Fine Neuron-Path Discovery for Interpretable Vision Transformers. [Link] [ArXiv] [code] </i><br>
+<u>Jiahao Zhang</u>, Wenshuo Dong, Jie Li, <u>Wei Tang</u>, <b>Lijie Hu</b>. <br>
+The Fifteenth International Conference on Learning Representations (ICLR 2027). </p>
+
+<li><p><i><b style="color: #C89933">[ICLR]</b> Coarse-to-Fine Neuron-Path Discovery for Interpretable Vision Transformers. [Link] [ArXiv] [code] </i><br>
+<u>Jiahao Zhang</u>, Wenshuo Dong, Jie Li, <u>Wei Tang</u>, <b>Lijie Hu</b>. <br>
+The Fifteenth International Conference on Learning Representations (ICLR 2027). </p>
+
+<li><p><i><b style="color: #C89933">[ICLR]</b> Suppression or Relocation? Safe-Anchored Relocation for LLM Unlearning. [Link] [ArXiv] [code] </i><br>
+<u>Peng Cui</u>, Xiaotian Lin, Hongcheng Gao, <u>Luqing Wang</u>, Yuyu Luo, <b>Lijie Hu</b>. <br>
+The Fifteenth International Conference on Learning Representations (ICLR 2027). </p>
+
+<li><p><i><b style="color: #C89933">[ICLR]</b> CABM: Efficient Concept Augmentation for Interpretable Deep Models. [Link] [ArXiv] [code] </i><br>
+<u>Hongbin Lin</u>, Xinyue Xu, Juangui Xu, Ziye Chen, Yi Lu, <b>Lijie Hu</b>. <br>
+The Fifteenth International Conference on Learning Representations (ICLR 2027). </p>
+
+<li><p><i><b style="color: #C89933">[ICLR]</b> D-Scope: Decomposing and Steering Diffusion Transformers with Sparse Autoencoders. [Link] [ArXiv] [code] </i><br>
+Xinyue Xu, Jiahao Zhang, <b>Lijie Hu†</b>, Peter Hase, Hao Wang†. <br>
+The Fifteenth International Conference on Learning Representations (ICLR 2027). </p>
+
 <h2><b style="color: #C89933">2026</b></h2>
 
 <h3>Conference Papers</h3>
