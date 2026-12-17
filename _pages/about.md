@@ -7,7 +7,13 @@ redirect_from:
   - /about.html
 ---
 
-Hi, I am Lijie Hu! I am an Assistant Professor in the <a href="https://mbzuai.ac.ae/research-department/machine-learning-department/">Machine Learning Department</a> at <a href="https://mbzuai.ac.ae/"> Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)</a>. I received my Ph.D. in Computer Science from King Abdullah University of Science and Technology (KAUST) in 2025. My research centers on Responsible AI, particularly Explainable AI (XAI) and Privacy‑preserving Machine Learning. My current efforts are devoted to provable and rigorous XAI that ensures transparency and accountability. Further details can be found on my <a href="https://lijie-hu.github.io/portfolio/">research page</a>.
+Hi, I am Lijie Hu! I am an Assistant Professor in the <a href="https://mbzuai.ac.ae/research-department/machine-learning-department/">Machine Learning Department</a> within the Division of Computing and Mathematical Sciences at <a href="https://mbzuai.ac.ae/"> Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)</a>. I lead the <a href="https://pa-interp.github.io/">PAI Lab</a> (Provable and Actionable Interpretability).
+
+I received my Ph.D. in Computer Science from King Abdullah University of Science and Technology (KAUST) in 2025. My research centers on Responsible AI, particularly Explainable AI (XAI) and Privacy‑preserving Machine Learning. My current efforts are devoted to 
+- Provable and Rigorous XAI that ensures transparency and accountability. 
+- XAI for Science. See our platform <a href="https://pa-interp.github.io/isd/">ISD (Interpretability for Scientific Discovery)</a> and <a href="https://huggingface.co/mbzuai-pai-lab">HuggingFace</a>.
+
+Further details can be found on my <a href="https://lijie-hu.github.io/portfolio/">research page</a>.
 <!-- where I had the privilege of being advised by Prof. <a href="https://shao3wangdi.github.io/">Di Wang</a>, who leads the <a href="https://pradalab1.github.io/">PRADA Lab</a> (Provable Responsible AI and Data Analytics Lab). Prior to that, I obtained my Master’s degree in Mathematics from Renmin University of China.-->
 
 
