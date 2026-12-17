@@ -7,7 +7,8 @@ redirect_from:
   - /about.html
 ---
 
-Hi, I am Lijie Hu! I am an Assistant Professor in the <a href="https://mbzuai.ac.ae/research-department/machine-learning-department/">Machine Learning Department</a> at <a href="https://mbzuai.ac.ae/"> Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)</a>. I received my Ph.D. in Computer Science from King Abdullah University of Science and Technology (KAUST) in 2025, where I had the privilege of being advised by Prof. <a href="https://shao3wangdi.github.io/">Di Wang</a>, who leads the <a href="https://pradalab1.github.io/">PRADA Lab</a> (Provable Responsible AI and Data Analytics Lab). Prior to that, I obtained my Master’s degree in Mathematics from Renmin University of China.
+Hi, I am Lijie Hu! I am an Assistant Professor in the <a href="https://mbzuai.ac.ae/research-department/machine-learning-department/">Machine Learning Department</a> at <a href="https://mbzuai.ac.ae/"> Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)</a>. I received my Ph.D. in Computer Science from King Abdullah University of Science and Technology (KAUST) in 2025. 
+<!-- where I had the privilege of being advised by Prof. <a href="https://shao3wangdi.github.io/">Di Wang</a>, who leads the <a href="https://pradalab1.github.io/">PRADA Lab</a> (Provable Responsible AI and Data Analytics Lab). Prior to that, I obtained my Master’s degree in Mathematics from Renmin University of China.-->
 
 My research centers on Responsible AI, particularly Explainable AI (XAI) and Privacy‑preserving Machine Learning. My current efforts are devoted to provable and rigorous XAI that ensures transparency and accountability. Further details can be found on my <a href="https://lijie-hu.github.io/portfolio/">research page</a>.
 
@@ -29,11 +30,16 @@ My lab is seeking several highly motivated PhD students and Postdocs. PhD positi
 <hr />
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉 Eight papers have been accepted at ICLR 2027! Congratulations to all the students and collaborators!
 - *2026.10*: &nbsp;🎉 I'm happy to serve as Area Chair of ICML 2027!
 - *2026.10*: &nbsp;🎉 I'm happy to serve as Session Chair of EMNLP 2026!
 - *2026.09*: &nbsp;🎉 Two papers have been accepted at NeurIPS 2026!
 - *2026.08*: &nbsp;🎉 Seven papers have been accepted at EMNLP 2026!
 - *2026.08*: &nbsp;🎉 I'm happy to serve as Area Chair of ICLR 2027!
+
+
+<details>
+  <summary> More... </summary>
 - *2026.07*: &nbsp;🎉 I'm happy to serve as Area Chair of ACML 2026 and Senior Program Committee of AAAI 2027!
 - *2026.07*: &nbsp;🎉 I'm happy to serve as Session Chair of ICML 2026!
 - *2026.06*: &nbsp;🎉 One paper has been accepted at ACM MM 2026!
@@ -45,9 +51,6 @@ My lab is seeking several highly motivated PhD students and Postdocs. PhD positi
 - *2026.04*: &nbsp;🎉 One paper has been accepted at TKDD!
 - *2026.04*: &nbsp;🎉 Three papers have been accepted at ACL 2026!
 - *2026.03*: &nbsp;🎉 One paper has been accepted at TMLR!
-
-<details>
-  <summary> More... </summary>
 - *2026.02*: &nbsp;🎉 One paper has been accepted at CVPR 2026! Congratulations to Hongji, Manjiang, and Junchi! <br>
 - *2026.02*: &nbsp;🎉 I'm happy to serve as Action Editor of The Journal of Data-centric Machine Learning Research (DMLR)! <br>
 - *2026.02*: &nbsp;🎉 One paper has been accepted at Advanced Science! <br>
