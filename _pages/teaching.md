@@ -12,7 +12,7 @@ Postdoc
 - Wei Tang (Ph.D.@Southeast), co-supervised with Fakhri Karray, 2026- <br>
 - Jinxing Zhou (Postdoc@MBZUAI), co-supervised with Fakhri Karray, 2026- <br>
 - Baofu Han (Ph.D.@Southeast), co-supervised with Mohsen Guizani, 2026- <br>
-- (incoming) Yuan Xiao (Ph.D.@NJU), co-supervised with Mohsen Guizani, 2026- <br>
+- Yuan Xiao (Ph.D.@NJU), co-supervised with Mohsen Guizani, 2026- <br>
 - (incoming) Wei Chen (Ph.D.@SCUT), co-supervised with Mohsen Guizani, 2027- <br>
 - (incoming) Yuan Chang (Ph.D.@XJTU), co-supervised with Mohsen Guizani, 2027- <br>
 
@@ -31,6 +31,7 @@ Master Student
 ===
 - Daniil Ognev (B.S.@CUHK), 2025- <br>
 - Zeqing Zhang (B.S.@Tsinghua), 2026- <br>
+- Zubair Bashir (B.S.@IIT Kanpur), 2026- <br>
 
 <hr />
 
