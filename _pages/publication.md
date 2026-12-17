@@ -52,6 +52,16 @@ The Fifteenth International Conference on Learning Representations (ICLR 2027). 
 Xinyue Xu*, <u>Jiahao Zhang*</u>, <b>Lijie Hu†</b>, Peter Hase, Hao Wang†. <br>
 The Fifteenth International Conference on Learning Representations (ICLR 2027). </p>
 
+<h3>Journal Papers</h3>
+
+<li><p><i><b style="color: #C89933">[Water Research]</b> Solar-driven evapofiltration enables co-production of lithium and freshwater from extreme brines. [Link] [ArXiv] [code] </i><br>
+Honglang Lu, <u>Jiahao Zhang</u>, Xingxiang Li, Jing Li, Yishuo Huang, Xiaoqin Zhong, Qingliang Liu, <b>Lijie Hu</b>, Zongyao Zhou, Jun Ma. <br>
+Water Research. </p>
+
+<li><p><i><b style="color: #C89933">[TMLR]</b> Concept Mediation Enables Robust Fine-Grained Visual Understanding. [Link] [ArXiv] [code] </i><br>
+Xinyue Xu, Yueying Hu, Hualiang Wang, <b>Lijie Hu</b>, Weiyang Liu, Adrian Weller, Xiaomeng Li. <br>
+Transactions on Machine Learning Research (TMLR). </p>
+
 <h2><b style="color: #C89933">2026</b></h2>
 
 <h3>Conference Papers</h3>
