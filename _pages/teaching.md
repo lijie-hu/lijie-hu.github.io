@@ -31,7 +31,7 @@ Master Student
 ===
 - Daniil Ognev (B.S.@CUHK), 2025- <br>
 - Zeqing Zhang (B.S.@Tsinghua), 2026- <br>
-- Zubair Bashir (B.S.@IIT Kanpur), 2026- <br>
+- Zubair Bashir (B.S.@IIT Kharagpur), 2026- <br>
 
 <hr />
 
